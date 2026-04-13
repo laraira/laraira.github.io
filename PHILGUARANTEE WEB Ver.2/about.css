@@ -1,0 +1,494 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* TOP BAR */
+.topbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 15px;
+  background: #ffffff;
+  font-size: 10.5px;
+  font-family: Alegreya SC;
+}
+
+/* MAIN NAV */
+.main-nav {
+  display: flex;
+  height: 33px;
+  justify-content: space-between;
+  align-items: center; 
+  background: #24205b;
+  font-size: 14px;
+  padding: 5px 5px;
+}
+
+.floating-header {
+  position: fixed;
+  top: 0;         
+  left: 0;         
+  width: 100%;     
+  z-index: 9999;
+  background: white;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 0;
+}
+
+.floating-header::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: linear-gradient(rgba(0,0,0,0.15), transparent);
+}
+
+/* LOGO */
+.logo img {
+  height: 51px;
+  margin-left: 25px;
+
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  gap: 25px;
+  
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-inline-end: 25px;
+  
+}
+
+
+/* SUB NAV WRAPPER */
+.subnav-wrapper {
+  display: flex;
+  justify-content: center; /* centers yellow box */
+  padding: 4px 10px;
+}
+
+/* SUB NAV */
+.sub-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* dropdowns left, time right */
+  width: 1020px;
+  height: 30px;         /* adjust so content fits */
+  max-width: 95%;        /* responsive */
+  padding: 5px 16px;
+  border-radius: 10px;
+  margin-top: 2px;
+  background: #f4b400;
+  box-sizing: border-box; /* include padding in width */
+}
+
+/* SUB LINKS */
+.sub-links {
+  display: flex;
+  gap: 10px;
+  color: white; 
+  align-items: center;
+  flex-wrap: wrap;
+  
+}
+
+.dropdown {
+  font-size: 11.5px;
+  padding: 0 8px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;           
+  cursor: pointer;
+  position: relative;
+  color: white; 
+ 
+}
+
+.dropdown:not(:last-child) {
+  border-right: 2px solid white;
+}
+
+.dropdown img {
+  width: 20px;
+  height: 20px;
+}
+
+/* RIGHT SECTION */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-left: 10px; 
+
+}
+
+#time {
+  font-size: 11px;
+  flex-shrink: 1; 
+  text-align: right;
+  
+
+}
+
+/* ICONS */
+.icons img {
+  height: 35px;
+  cursor: pointer;
+}
+
+
+
+
+
+/* ------------------VISION MISSION-------------------- */
+/* SECTION WRAPPER */
+.about-cards {
+  background: #ffffff;
+  margin-top: 100px;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center; /* ✅ center everything */
+}
+
+/* MAIN CONTAINER */
+.about-wrapper {
+  width: 100%;
+  max-width: 1020px;
+}
+
+/* TOP ROW */
+.top-cards {
+  display: flex;
+  justify-content: center; 
+  gap: 20px;
+  flex-wrap: wrap; /* ✅ prevents breaking on smaller screens */
+}
+
+/* CARD IMAGES */
+.top-cards img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  flex: 1 1 45%; /* ✅ keeps them equal size */
+  object-fit: contain;
+}
+
+/* BOTTOM CARD */
+.bottom-card {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+}
+
+.bottom-card img {
+  width: 100%;
+  max-width: 700px; /* ✅ slightly wider but controlled */
+  height: auto;
+  object-fit: contain;
+}
+
+
+
+/* ------------------CORE VALUES-------------------- */
+/* container */
+.core-wrapper {
+  width: 100%;
+  flex-wrap: wrap;
+  display: flex;
+  gap: 1px;
+  margin: 0 auto 40px;
+  margin-left: -10px;
+  margin-top: 50px;
+  padding: 0 10px;
+  justify-content: space-between;
+
+}
+
+/* cards */
+.core-card {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* images */
+.core-card img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  
+}
+
+
+
+/*-----------------------MANDATE AND EXECUTIVE---------------------------*/
+/* MAIN SECTION */
+.history-mandate {
+  display: flex;
+  gap: 30px;
+  width: 90%;
+  margin: 50px auto;
+  margin-top: 100px;
+}
+
+/* LEFT SIDE */
+.left-content {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* CARD */
+.card-box {
+  background: #e6e6e6;
+  border-radius: 6px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* HEADER IMAGE */
+.card-header {
+  width: 100%;
+  display: block;
+}
+
+/* BODY */
+.card-body {
+  text-align: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1
+}
+
+.card-body h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.date {
+  font-size: 12px;
+  margin: 5px 0 10px;
+}
+
+.desc {
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+/* BUTTON */
+.card-btn {
+  align-self: center;
+  display: inline-block;
+
+  background: #2c2c8c;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.card-btn:hover {
+  background: #1a1a5a;
+}
+
+/* RIGHT SIDE LOGOS */
+.right-logos {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.right-logos img {
+  width: 72px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.right-logos img:hover {
+  transform: scale(1.05);
+}
+
+.right-logos p{
+  font-size: 12px;
+}
+
+
+/*-----------------------BOARD OF DIRECTORS---------------------------*/
+.board-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 10px;
+  background: #ffffff;
+}
+
+/* TITLE IMAGE */
+.title-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.title-container img {
+  width: 100%;
+  max-width: 1500px;  /* control full size */
+  height: auto;
+}
+
+/* BOARD IMAGE */
+.board-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.board-container img {
+  width: 100%;
+  max-width: 2000px;  /* SAME width as title for alignment */
+  height: auto;
+}
+
+
+
+/*-----------------------ORGANIZATIONAL STRUCTURE---------------------------*/
+.org-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 10px;
+  background: #ffffff;
+}
+
+/* TITLE IMAGE */
+.title-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.title-container img {
+  width: 100%;
+  max-width: 1500px;  /* control full size */
+  height: auto;
+}
+
+/* BOARD IMAGE */
+.org-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 200px;
+}
+
+.org-container img {
+  width: 100%;
+  max-width: 2000px;  /* SAME width as title for alignment */
+  height: auto;
+}
+
+
+
+/*-----------------------DETAILS---------------------------*/
+/* MAIN FOOTER */
+.footer {
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* TOP SECTION */
+.footer-top {
+  background: url('assets/BUILDINGS.png'); 
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+}
+
+/* COLUMNS */
+.footer-col {
+  width: 20%;
+  font-size: 13px;
+  margin-left: 50px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin: 3px 0;
+}
+
+.footer-col a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+}
+
+/* RIGHT LOGO */
+.footer-col.right img {
+  width: 120px;
+  margin-top: 10px;
+}
+
+/* BOTTOM INFO */
+.footer-bottom {
+  background: url('assets/texture.png'); 
+  background-size: cover;
+  display: flex;
+  justify-content: space-between;
+  padding: 35px 50px;
+  color: black;
+  font-size: 13px;
+}
+
+.bottom-col {
+  width: 25%;
+}
+
+/* COPYRIGHT */
+.footer-copy {
+  background: #040041;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  font-family: Alegreya SC;
+  font-size: 10.5px;
+  margin-top: -10.5px;
+  margin-bottom: -10px;
+}
+
+.footer-copy p {
+  margin: 2px 0;
+}
+
